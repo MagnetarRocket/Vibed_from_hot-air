@@ -32,6 +32,10 @@ It sounded so good to be true. Reality is that like every other project here… 
 
 https://github.com/lonemeow/penumbra-minicomputer/tree/main
 
+# New glide
+
+https://github.com/Danaozhong/3dfx-Glide-API
+
 # Solidcraft
 
 https://github.com/tangency-labs/solidcraft
